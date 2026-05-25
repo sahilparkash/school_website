@@ -1,0 +1,23 @@
+<html>  
+<head>  
+<title>login</title>
+<script type="text/javascript">
+    function submit_form(){alert('Login Successfuly');
+}
+function create(){
+    window.location="signup.html";
+}
+</script>
+</head>  
+<body align="center" > 
+<form onsubmit="submit_form()">
+    <table cellspacing="2" align="center" cellpadding="8" border="0">
+        <tr><td>Email </td>  
+            <td><input type="text" placeholder="Enter your email id" id="e1"></td></tr> 
+            <tr><td> Password</td>  
+            <td><input type="password" placeholder="Set a password" id="p1"></td></tr>
+            <td><input type="submit" value="Login"/ >  </td>
+<td><input type="button" value="SignUp" onClick="create()">  </td>
+</table> </form>
+</body>
+</html>
